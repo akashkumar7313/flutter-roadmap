@@ -1,0 +1,97 @@
+## Project Overview: Flutter App Development for Data Plan E-Commerce
+
+This project involves developing a **Flutter-based mobile app** for purchasing and managing international data plans. The app functions similarly to an e-commerce platform, where users select a country category and purchase corresponding data plans.
+
+---
+
+## Core Functional Modules and User Flow
+
+### 1. **Onboarding Module**
+- **Authentication Options**: Login/signup via **email or phone number** (final version will use only one of these).
+- **OTP Verification**: One-time password for authentication with validation checks.
+- **Additional Authentication**: Social media sign-in options (Google, Facebook, Apple).
+- **Static Screens**: Includes Privacy Policy, Terms & Conditions, and No Internet Connection screens.
+- **Note**: No "Forgot Password" flow since OTP replaces password functionality.
+
+### 2. **Data Plan Selection Module**
+- **Welcome Screen**: Displays app logo and options.
+- **Country Selection**: Acts as a category filter for data plans.
+- **Plan Listing**: Users view multiple plans per country with pricing.
+- **Stepwise Selection**: Users select plans step-by-step, no quantity selection (single purchase per SIM/phone).
+- **Search Functionality**: Search box to find countries/plans.
+
+### 3. **Checkout Module**
+- **Cart Overview**: Shows selected data plan for purchase.
+- **Payment Options**:
+  - Stripe payment gateway integration.
+  - Credit/Debit cards.
+  - Apple Pay.
+  - Coupon code application.
+- **Terms & Conditions**: User must agree before purchase.
+- **Static Device List**: Searchable static list from API (irrelevant button to be ignored).
+
+### 4. **Post-Purchase / Account Module**
+- **User Account View**:
+  - Displays remaining data balance on SIM card.
+  - Shows installation instructions.
+  - QR code provided for data plan installation.
+- **Data Activation**: Once installed, data plan activated via APIs.
+- **Data Usage Monitoring**: Users can track consumed data similar to apps like Go or AT&T.
+- **Plan Renewal/Change**: Users can view and switch plans after activation.
+
+---
+
+## Technical Considerations & Requirements
+
+| Aspect                 | Details                                                                                                                                   | Notes                                           |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
+| **API Availability**   | Complete API will be provided to drive backend data (plans, user info, device list, activation, consumption).                             | Development depends on API integration.          |
+| **Payment Integration**| Stripe gateway with multiple payment options including Apple Pay.                                                                        | Coupon code and payment validation included.    |
+| **Authentication**     | OTP-based login without password recovery; social sign-ins optional.                                                                      | Simplicity in user authentication flows.        |
+| **UI/UX**              | Stepwise plan selection, clear onboarding, and account management screens.                                                                | Design system to be implemented in Flutter.     |
+| **Static Content**     | Terms, privacy, device list, no internet screen are static but searchable.                                                                 | Content delivered via API or embedded resources.|
+| **Data Consumption**   | Real-time updates on data usage and plan status post-installation.                                                                         | Requires API calls and local data display.       |
+
+---
+
+## Development Planning Considerations
+
+- **Module Breakdown**:
+  - Onboarding & Authentication
+  - Plan Selection & Search
+  - Checkout & Payment Processing
+  - Account Dashboard & Data Monitoring
+
+- **Estimated Development Time**:
+  - Dependent on API readiness and complexity of payment integration.
+  - Social sign-in and OTP flows require thorough validation.
+  - UI/UX needs to reflect clear navigation through selection and checkout.
+
+- **Resource Needs**:
+  - Potential need for additional developers if complex API integration or payment gateway customization is required.
+  - Expertise in Flutter for front-end and API integration.
+  - Testing for OTP flows, payment, and data activation.
+
+---
+
+### Summary & Key Takeaways
+
+- The app is a **Flutter e-commerce platform** for purchasing and managing international data plans.
+- It features **OTP-based authentication**, optional social login, and **stepwise plan selection by country**.
+- **Stripe payment gateway** with coupon and Apple Pay is integrated for checkout.
+- Post-purchase, users can **activate plans via QR codes**, monitor **data usage**, and view installation instructions.
+- Development depends on **API availability** and requires careful planning for authentication, payment, and real-time data tracking.
+- The project structure encourages modular development: onboarding, plan selection, checkout, and account management.
+- Additional developers or capabilities may be needed based on API complexity and payment integration challenges.
+
+
+
+
+
+
+
+
+- Brief introduction to your experience with Flutter or eCommerce app development.
+- Your approach to this project.
+- Expected timeline and development phases breakdown.
+- Time estimation if working solo, or preference for team involvement to expedite completion.
